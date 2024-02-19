@@ -1,1 +1,1 @@
-© Ingeniería Gallega de Software SLU
+2024 © Ingeniería Gallega de Software SLU
