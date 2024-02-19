@@ -1,0 +1,1 @@
+© Ingeniería Gallega de Software SLU
